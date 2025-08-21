@@ -3,7 +3,7 @@
 import { NextFunction, Request, Response } from "express";
 import httpStatus from "http-status-codes";
 import { UserServices } from "./user.service";
-import cacheAsync from "../../utils/cachAsync";
+import cacheAsync from "../../utils/cacheAsync";
 import { sendResponse } from "../../utils/sendResponse";
 
 const createUser = cacheAsync(async (req: Request, res: Response, next: NextFunction) => {
