@@ -15,7 +15,7 @@ export enum Role {
  */
 
 export interface IAuthProvider {
-    provider: string; // google, credential
+    provider: "google" | "credentials";  // "Google", "Credential"
     providerId: string;
 }
 
